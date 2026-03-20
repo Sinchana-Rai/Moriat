@@ -1,0 +1,18 @@
+# Node backend
+node_modules/
+server/data/
+
+# Frontend (React/Vite)
+web/node_modules/
+web/.vite/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional: environment files
+.env
+.env.local
