@@ -1,4 +1,4 @@
-# Proctored Coding Assessment Platform — Fixed Version
+# Proctored Coding Assessment Platform
 
 This package includes the missing feedback items from the MVP review:
 
